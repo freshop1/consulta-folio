@@ -22,6 +22,14 @@ const FOLIOS_VALIDOS = {
     estatus: "CONSTANCIA VALIDADA",
     fechadenacimiento: "19/03/2005",
     lugardenacimiento: "TLALNEPANTLA, ESTADO DE MÉXICO"
+  },
+  "12345678901234567890": {
+    folio: "12345678901234567890",
+    nombre: "XIMENA VIANEY GARCIA HERNANDEZ",
+    curp: "PERF881222HMCRCB00",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "16/09/2001",
+    lugardenacimiento: "CIUDAD DE MÉXICO"
   }
 };
 
