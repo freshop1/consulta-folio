@@ -39,6 +39,14 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "13/01/1946",
     lugardenacimiento: "TECAMACHALCO, PUEBLA"
   },
+  "16389278902678925367": {
+    folio: "16389278902678925367",
+    nombre: "SOFIA EMILIA HERNÁNDEZ HERNÁNDEZ",
+    curp: "HEHS080818MCSRRFA4",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "18/08/2008",
+    lugardenacimiento: "CHIAPAS"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
