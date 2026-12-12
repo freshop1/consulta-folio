@@ -106,4 +106,3 @@ folioInput.addEventListener("keydown", (event) => {
 });
 cerrarModalBtn.addEventListener("click", cerrarModal);
 ```[cite: 7]
-
