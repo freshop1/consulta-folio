@@ -30,6 +30,14 @@ const FOLIOS_VALIDOS = {
     estatus: "CONSTANCIA VALIDADA",
     fechadenacimiento: "16/09/2001",
     lugardenacimiento: "CIUDAD DE MÉXICO"
+  },
+  "527773538036343682": {
+    folio: "527773538036343682",
+    nombre: "DEMETRIO LUIS CHAVEZ CLAUDIO",
+    curp: "CACD460113HPLHLM06",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "13/01/1946",
+    lugardenacimiento: "TECAMACHALCO, PUEBLA"
   }
 };
 
@@ -97,3 +105,5 @@ folioInput.addEventListener("keydown", (event) => {
   }
 });
 cerrarModalBtn.addEventListener("click", cerrarModal);
+```[cite: 7]
+
