@@ -47,6 +47,14 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "18/08/2008",
     lugardenacimiento: "CHIAPAS"
   },
+   "73654362890265200287": {
+    folio: "73654362890265200287",
+    nombre: "CITLALI GOMEZ AVILES",
+    curp: "GOAC090111MVZMVTA6",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "11/01/2009",
+    lugardenacimiento: "VERACRUZ"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
