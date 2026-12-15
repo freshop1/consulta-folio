@@ -55,6 +55,14 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "11/01/2009",
     lugardenacimiento: "VERACRUZ"
   },
+   "72228989892026373644": {
+    folio: "72228989892026373644",
+    nombre: "ANIZADAY DE LA CRUZ ORTEGA",
+    curp: "CUOA911003MVZRRN02",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "03/10/1991",
+    lugardenacimiento: "VERACRUZ"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
