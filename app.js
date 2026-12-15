@@ -63,6 +63,22 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "03/10/1991",
     lugardenacimiento: "VERACRUZ"
   },
+   "12114678465887966758": {
+    folio: "12114678465887966758",
+    nombre: "HECTOR GONZALEZ RODRIGUEZ",
+    curp: "GORH610328HNLNDC14",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "28/03/1961",
+    lugardenacimiento: "NUEVO LEON"
+  },
+   "09890075676764377811": {
+    folio: "09890075676764377811",
+    nombre: "CINTHIA NAYELY VELAZQUEZ ROSAS",
+    curp: "VERC911128MMCLSN02",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "20/11/1991",
+    lugardenacimiento: "ESTADO DE MÉXICO"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
