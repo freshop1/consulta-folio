@@ -119,7 +119,14 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "12/05/2000",
     lugardenacimiento: "OAXACA"
   },
-  
+      "95314628974053692146": {
+    folio: "95314628974053692146",
+    nombre: "ANGELES FERNANDA GERARDO RODRÍGUEZ",
+    curp: "GERA081128MMCRDNA4",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "28/11/2008",
+    lugardenacimiento: "ESTADO DE MÉXICO"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
