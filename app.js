@@ -79,6 +79,47 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "20/11/1991",
     lugardenacimiento: "ESTADO DE MÉXICO"
   },
+     "25682552435267676111": {
+    folio: "25682552435267676111",
+    nombre: "CESAR IXTLAPALE CASTORENA",
+    curp: "IACC000825HPLXSSA4",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "25/08/2000",
+    lugardenacimiento: "PUEBLA"
+  },
+     "93778364010173883790": {
+    folio: "93778364010173883790",
+    nombre: "JESUS INOCENTE SOLIS TORRES",
+    curp: "SOTJ961228HCSLRS00",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "28/12/1996",
+    lugardenacimiento: "CHIAPAS"
+  },
+    "98976565437896123231": {
+    folio: "98976565437896123231",
+    nombre: "EDUARDO HUIZAR TALAVERA",
+    curp: "HUTE950608HZSZLD03",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "08/06/1995",
+    lugardenacimiento: "ZACATECAS"
+  },
+    "34534523241587965342": {
+    folio: "34534523241587965342",
+    nombre: "JOSE ALONSO VIVES ORTEGA",
+    curp: "VIOA471206HSLVRL03",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "06/12/1947",
+    lugardenacimiento: "SINALOA"
+  },
+    "45678123455435112987": {
+    folio: "45678123455435112987",
+    nombre: "MIRIAM MARLENNE JIMENEZ VICTORIANO",
+    curp: "JIVM000512MOCMCRA2",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "12/05/2000",
+    lugardenacimiento: "OAXACA"
+  },
+  
 };
 
 const folioInput = document.getElementById("folioInput");
