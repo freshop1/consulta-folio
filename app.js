@@ -127,6 +127,14 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "28/11/2008",
     lugardenacimiento: "ESTADO DE MÉXICO"
   },
+     "05963124592358746985": {
+    folio: "05963124592358746985",
+    nombre: "NANCY VELÁZQUEZ GARCÍA",
+    curp: "VEGN010708MCSLRNA3",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "08/07/2001",
+    lugardenacimiento: "CHIAPAS"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
