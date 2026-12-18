@@ -167,6 +167,14 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "01/08/1928",
     lugardenacimiento: "COAHUILA"
   },
+     "73829923344738559988": {
+    folio: "73829923344738559988",
+    nombre: "ERIKA GUZMAN CASTELAZO*",
+    curp: "GUCE930118MDFZSR08",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "18/01/1993",
+    lugardenacimiento: "ESTADO DE MÉXICO"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
