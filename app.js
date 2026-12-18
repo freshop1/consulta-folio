@@ -135,6 +135,30 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "08/07/2001",
     lugardenacimiento: "CHIAPAS"
   },
+  "33265980986532214785": {
+    folio: "33265980986532214785",
+    nombre: "KIMBERLY JOSELINE LOPEZ LEDESMA",
+    curp: "LOLK931027MJCPDM02",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "27/10/1993",
+    lugardenacimiento: "JALISCO"
+  },
+    "14523678129246981235": {
+    folio: "14523678129246981235",
+    nombre: "JESUS RODOLFO OSORIO SALAZAR",
+    curp: "OOSJ871218HSLSLS06",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "18/12/1987",
+    lugardenacimiento: "SINALOA"
+  },
+  "08529637410852963741": {
+    folio: "08529637410852963741",
+    nombre: "MARIA LEONOR CASTELAZO RICO",
+    curp: "CARL610609MDFSCN08",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "09/06/1961",
+    lugardenacimiento: "CDMX"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
