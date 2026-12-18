@@ -159,6 +159,14 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "09/06/1961",
     lugardenacimiento: "CDMX"
   },
+    "83746526199123527812": {
+    folio: "83746526199123527812",
+    nombre: "LEONARDO MORALES GONZALEZ",
+    curp: "MOGL280801HCLRNN02",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "01/08/1928",
+    lugardenacimiento: "COAHUILA"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
