@@ -191,6 +191,14 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "18/01/1993",
     lugardenacimiento: "CDMX"
   },
+     "87873563542671992635": {
+    folio: "87873563542671992635",
+    nombre: "FRANCISCA LIRA GAYOSSO",
+    curp: "LIGF530520MHGRYR06",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "20/05/1953",
+    lugardenacimiento: "TULANCINGO"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
