@@ -175,6 +175,22 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "18/01/1993",
     lugardenacimiento: "ESTADO DE MÉXICO"
   },
+     "83678362910238763890": {
+    folio: "83678362910238763890",
+    nombre: "CECILIA REYES ORTIZ",
+    curp: "REOC891008MZSYRC00",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "08/10/1989",
+    lugardenacimiento: "ZACATECAS"
+  },
+     "22263784998746634921": {
+    folio: "22263784998746634921",
+    nombre: "ERIKA GUZMAN CASTELAZO*",
+    curp: "GUCE930118MDFZSR08",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "18/01/1993",
+    lugardenacimiento: "CDMX"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
