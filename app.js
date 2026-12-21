@@ -199,6 +199,22 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "20/05/1953",
     lugardenacimiento: "TULANCINGO"
   },
+      "73546985454326667890": {
+    folio: "73546985454326667890",
+    nombre: "MÓNICA ALEJANDRA ESCALANTE MARTÍNEZ",
+    curp: "EAMM980910MTSSRN01",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "10/09/1998",
+    lugardenacimiento: "TAMAULIPAS"
+  },
+      "00964712325634290878": {
+    folio: "00964712325634290878",
+    nombre: "IVÁN ALBERTO GUEVARA TORRES",
+    curp: "GUTI960601HNLVRV05",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "01/06/1996",
+    lugardenacimiento: "NUEVO LEON"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
