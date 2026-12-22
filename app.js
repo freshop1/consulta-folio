@@ -215,6 +215,14 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "01/06/1996",
     lugardenacimiento: "NUEVO LEON"
   },
+     "6662590768112364680": {
+    folio: "6662590768112364680",
+    nombre: "ROCIO MARISELA LOPEZ OLAEZ",
+    curp: "LOOR631117MDFPLC01",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "17/11/1963",
+    lugardenacimiento: "CDMX"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
