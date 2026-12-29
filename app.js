@@ -223,6 +223,14 @@ const FOLIOS_VALIDOS = {
     fechadenacimiento: "17/11/1963",
     lugardenacimiento: "CDMX"
   },
+       "88826363780292213414": {
+    folio: "88826363780292213414",
+    nombre: "JULIANA SELENE MARTINEZ FLORES",
+    curp: "MAFJ820325MJCRLL05 ",
+    estatus: "CONSTANCIA VALIDADA",
+    fechadenacimiento: "25/03/1982",
+    lugardenacimiento: "JALISCO"
+  },
 };
 
 const folioInput = document.getElementById("folioInput");
